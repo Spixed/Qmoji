@@ -4,7 +4,7 @@
 
 Collect QQ Emojis from app QQNT for personal use. (I called it Qmoji, so Qmoji is not the official name of this series of emojis)
 
-They're stored in `/Users/{username}/Library/Containers/com.tencent.qq/Data/Library/Application Support/QQ/global/nt_data/Emoji/emoji-resource` in macOS(I don't know where they are in other systems), then I extracted them and did a little work of sorting. 
+They're stored in `/Users/{username}/Library/Containers/com.tencent.qq/Data/Library/Application Support/QQ/global/nt_data/Emoji/emoji-resource` in macOS and `C:\Users\{username}\Documents\Tencent Files\nt_qq\global\nt_data\Emoji\emoji-resource` in Windows, then I extracted them and did a little work of sorting. 
 
 > This repo is not affiliated with Tencent. All rights reserved.
 
